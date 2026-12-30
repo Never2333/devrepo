@@ -1,0 +1,32 @@
+Origin: CShop Devkit
+Label: CShop Devkit
+Description: CShop Devkit APT repo (GitHub Pages).
+Date: Wed, 30 Dec 2026 03:00:00 +0000
+MD5Sum:
+ ec61ec9cb6720ba4573e6bf7691069de             4635 Packages
+ 5dc80582712b282b6def499032b3157a             1810 Packages.bz2
+ ea0950937794c4fc75798452226f83af             1631 Packages.gz
+ 918ce9139994603c7dc5abb5bc2075a1             1648 Packages.xz
+ e5631fc590566acfcc3b4bc83e101afc             1586 Packages.zst
+ 7f9b43f9406a1403f0361871d01037b7              130 Release
+SHA1:
+ ea0ad3d8fa376d96f15c857d56c3bfb39d5a4989             4635 Packages
+ 024d1c9cf552cc4eccd35c925ee305f39f601f65             1810 Packages.bz2
+ 3e97d40bf18d3fb093091eb6a6061f87f26122f3             1631 Packages.gz
+ db6eedfa3ede10205678335459b3ea484cdd9316             1648 Packages.xz
+ 7f2702c07170418c0cb5d869e5a77c18bc5483ce             1586 Packages.zst
+ 50b50c7aca8c2685c2332a3c8e13353889b6d1a7              130 Release
+SHA256:
+ 3313ef326610fe5e224085f5aaf116790d285fbf41690a0aafb70b820c9ab248             4635 Packages
+ 4ec0ef63fe47f7e7d79c7ea91a89ab5841cf391488e45054794e906014c1773d             1810 Packages.bz2
+ 240a8e33d5d487dadab6c29bbfd0d604d91af7925481738eeb4795d6952992db             1631 Packages.gz
+ c187d3654d146d59deec2bc389afdf2bfbe28a41463d7ef00b097d3e7b083bd5             1648 Packages.xz
+ b289b85d9da90b74e8d1d3d9e8ff66d3eb3df4858224e7eeb8eb2cd5fac65c74             1586 Packages.zst
+ 6b1ea4ee25bd8bd375df29fab4a1976ce1f224e29e228f5191598376507b8152              130 Release
+SHA512:
+ 33ae05aa936351ced8bd0f7e431cb99833c2fb020566014167fcb4bc99fd5e56f70cff2716ab5e86c92f6bf3f7945301c20924915a343c8c926ad6f6ca8fc68e             4635 Packages
+ 04bc0d4052f3fb57176eae7c6a04b54b3c788d568d1c8ece86c7767e0284873d1ef18dcdc7662da37f5e6a3e88e1eaae08f441237c3320a7d4bc5dba368e24fb             1810 Packages.bz2
+ bee81fcdf33952b32dc1a4f863f8afe3acdce12f7a64d6b4c3e33577ec884f443705a9911ddf369ead01ddc1da158165062ca72dcb109ce5f275a4067e4c1e49             1631 Packages.gz
+ 7aebf9d76c9dfd6054b801eac9d5ecbbb7b168a4e09e6d34b7d4dc40269315a8cb196ebd00e37c261c4ece6009c54da4da2e88bd07438a787023b3fabc4af653             1648 Packages.xz
+ c9afff252a478b6fac3521cee3b22d6d9e2c4e8bbeb012aa46ca70a3e655f9f777e9e8468f46279c276e332919d735955e6d0fb8b0a9ca054d2ff872945889f5             1586 Packages.zst
+ f9375632290bb9f77dff8bdca69c9ef49503d3995cdfe1e7147a9bee44e35ecd1ccb024aa073d0f3a87aa1ceee7a649f94db3bccb18f27ed43951ebbde0b3ab6              130 Release
